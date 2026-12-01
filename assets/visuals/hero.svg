@@ -8,8 +8,6 @@
 <text x="74" y="316" font-size="22" fill="#9bb6cc">in the Chinese ETF market</text>
 <path fill="none" d="M74 364H916" stroke="#fff" stroke-opacity=".18"/>
 <text x="74" y="423" font-size="37" font-weight="bold" fill="white">26</text><text x="74" y="460" font-size="18" fill="#9bb6cc">registered teams</text>
-<text x="346" y="423" font-size="37" font-weight="bold" fill="white">14</text><text x="346" y="460" font-size="18" fill="#9bb6cc">valid systems</text>
-<text x="608" y="423" font-size="37" font-weight="bold" fill="#7ee3d2">2</text><text x="608" y="460" font-size="18" fill="#9bb6cc">allocation tracks</text>
 <g transform="translate(1080 100)"><circle cx="175" cy="178" r="162" stroke="#71cecc" stroke-opacity=".23" fill="none"/><circle cx="175" cy="178" r="121" stroke="#71cecc" stroke-opacity=".15" fill="none"/>
 <path fill="none" d="M30 95L175 178L319 95M30 263L175 178L319 263" stroke="#71cecc" stroke-width="2" stroke-opacity=".55"/>
 <rect x="103" y="140" width="144" height="76" rx="18" fill="#227d95"/><text x="175" y="186" text-anchor="middle" fill="white" font-size="23" font-weight="bold">AGENT</text>
