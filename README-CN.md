@@ -1,6 +1,16 @@
-# NLPCC2026-Shared-Task-4：面向中国市场资产配置的投资顾问智能体
+# CN-Buzz2Portfolio · NLPCC 2026 Shared Task 4
+
+![CN-Buzz2Portfolio: financial news to portfolio decisions](assets/visuals/hero.png)
 
 [English](README.md)
+
+[正式论文](https://arxiv.org/abs/2603.22305) · [项目主页](https://splash-li.github.io/NLPCC2026-Shared-Task-4/) · [最终成绩](RESULTS.md) · [数据与 Starter Kit](NLPCC_tasks/README-CN.md)
+
+## 从新闻到投资组合
+
+![论文主题图：CN-Buzz2Portfolio 任务流程](assets/visuals/benchmark-teaser.png)
+
+每日财经热点与历史行情 → 参赛者构建的投资 Agent → 宏观配置 / 行业轮动 → 统一回测。图为正式论文中的任务总览。
 
 > ⚠️ **重要声明**
 >
@@ -14,13 +24,24 @@ NLPCC 2026 Shared Task 4 已结束，相关工作已在大会进行汇报。共 
 - **行业轮动赛道冠军：FinArbi**，B榜夏普比率 **1.97**。
 - [完整最终排名与指标](RESULTS.md) · [机器可读结果](results.csv) · [队伍与机构](PARTICIPANTS.md)
 
+![两个赛道的完整 B 榜夏普比率](assets/visuals/final-results.png)
+
 最终排名依据隐藏的 2026 年 B 榜（1月1日至6月1日）未四舍五入的夏普比率。结果对应比赛时冻结的评测设置。
 
 ## 论文与资料
 
-- 比赛综述：*Benchmarking LLM-Based Investment Advisor Agents for Asset Allocation in the Chinese ETF Market: Overview of NLPCC 2026 Shared Task 4*。[正式版 PDF](papers/NLPCC2026-Shared-Task-4-Overview.pdf)。
-- [早期 benchmark 预印本：CN-Buzz2Portfolio](https://arxiv.org/abs/2603.22305v1)（原条目的 v1 存档；正式版正在准备更新至同一 arXiv 条目）。
+- 比赛综述：*Benchmarking LLM-Based Investment Advisor Agents for Asset Allocation in the Chinese ETF Market: Overview of NLPCC 2026 Shared Task 4*。[正式论文](https://arxiv.org/abs/2603.22305) · [PDF 镜像](papers/NLPCC2026-Shared-Task-4-Overview.pdf)。
 - [比赛官网](https://splash-li.github.io/NLPCC2026-Shared-Task-4/) · [大会官方页面](http://tcci.ccf.org.cn/conference/2026/shared-tasks/)
+
+## 论文实验：CPA 基线
+
+![统一 CPA 工作流下的模型与市场基线比较](assets/visuals/baseline-comparison.png)
+
+在相同的 Compression–Perception–Allocation 工作流下，不同模型呈现不同的投资表现。图中包含全部 10 个 LLM 和 4 个量化 / 市场基线，数据来自正式论文的 2026 B 榜实验。**这是组织者基线实验，与上方参赛队伍排名分开展示。** 完整收益、回撤及跨年度结果见论文。
+
+## 大会与组织工作
+
+<table><tr><td width="55%"><a href="http://tcci.ccf.org.cn/conference/2026/shared-tasks/#task-4"><img src="assets/visuals/nlpcc-official-task.png" alt="NLPCC 2026 官方 Task 4 页面" width="100%"></a></td><td width="45%"><a href="papers/NLPCC2026-Organizer-Certificate.pdf"><img src="assets/visuals/organizer-certificate.png" alt="NLPCC 2026 组委会致谢证书" width="100%"></a></td></tr><tr><td>大会官方任务介绍</td><td>颁发给全体组织者的致谢证书</td></tr></table>
 
 ## 任务介绍
 

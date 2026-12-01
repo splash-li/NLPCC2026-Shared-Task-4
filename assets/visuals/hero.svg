@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560">
+<defs><linearGradient id="bg"><stop stop-color="#081a36"/><stop offset="1" stop-color="#123f61"/></linearGradient><pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path fill="none" d="M42 0H0V42" stroke="#fff" stroke-opacity=".04"/></pattern></defs>
+<rect width="1600" height="560" rx="24" fill="url(#bg)"/><rect width="1600" height="560" fill="url(#grid)"/>
+<g font-family="DejaVu Sans,Arial,sans-serif"><rect x="70" y="55" width="362" height="39" rx="19" fill="#ffffff" fill-opacity=".12"/><text x="91" y="81" fill="#7ee3d2" font-size="18" letter-spacing="2">NLPCC 2026 / SHARED TASK 4</text>
+<text x="70" y="175" font-size="67" fill="white" font-weight="bold" letter-spacing="-2">CN-Buzz2Portfolio</text>
+<text x="74" y="236" font-size="29" fill="#d4e7f5">From financial news to portfolio decisions.</text>
+<text x="74" y="284" font-size="22" fill="#9bb6cc">Benchmarking LLM-based investment advisor agents</text>
+<text x="74" y="316" font-size="22" fill="#9bb6cc">in the Chinese ETF market</text>
+<path fill="none" d="M74 364H916" stroke="#fff" stroke-opacity=".18"/>
+<text x="74" y="423" font-size="37" font-weight="bold" fill="white">26</text><text x="74" y="460" font-size="18" fill="#9bb6cc">registered teams</text>
+<text x="346" y="423" font-size="37" font-weight="bold" fill="white">14</text><text x="346" y="460" font-size="18" fill="#9bb6cc">valid systems</text>
+<text x="608" y="423" font-size="37" font-weight="bold" fill="#7ee3d2">2</text><text x="608" y="460" font-size="18" fill="#9bb6cc">allocation tracks</text>
+<g transform="translate(1080 100)"><circle cx="175" cy="178" r="162" stroke="#71cecc" stroke-opacity=".23" fill="none"/><circle cx="175" cy="178" r="121" stroke="#71cecc" stroke-opacity=".15" fill="none"/>
+<path fill="none" d="M30 95L175 178L319 95M30 263L175 178L319 263" stroke="#71cecc" stroke-width="2" stroke-opacity=".55"/>
+<rect x="103" y="140" width="144" height="76" rx="18" fill="#227d95"/><text x="175" y="186" text-anchor="middle" fill="white" font-size="23" font-weight="bold">AGENT</text>
+<g fill="#123956" stroke="#60b3bb"><rect x="-32" y="64" width="124" height="61" rx="12"/><rect x="257" y="64" width="124" height="61" rx="12"/><rect x="-32" y="232" width="124" height="61" rx="12"/><rect x="257" y="232" width="124" height="61" rx="12"/></g>
+<g fill="#d4e7f5" font-size="17" text-anchor="middle"><text x="30" y="102">NEWS</text><text x="319" y="102">MARKET</text><text x="30" y="270">RISK</text><text x="319" y="270">WEIGHTS</text></g></g></g></svg>

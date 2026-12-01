@@ -1,0 +1,15 @@
+baseline,family,track1_sharpe,track2_sharpe
+DeepSeek-R1,CPA,0.27,1.05
+Qwen3-32B-Think,CPA,-0.20,0.39
+Qwen3-Max-Think,CPA,0.55,0.64
+DeepSeek-V4-Flash,CPA,0.73,0.69
+DeepSeek-V3,CPA,-0.59,0.46
+Gemini-2.5-Pro,CPA,-0.88,-0.03
+GPT-5,CPA,0.65,0.16
+GLM-4.6,CPA,0.43,1.05
+Qwen3-32B,CPA,-0.14,-0.18
+Qwen3-Max,CPA,0.51,-0.16
+Momentum,Quantitative,-0.43,0.86
+MVO,Quantitative,0.37,0.88
+CSI 300 B&H,Market,0.65,0.65
+EW Portfolio B&H,Market,-0.22,-0.57

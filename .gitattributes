@@ -3,3 +3,6 @@
 
 # Keep the small public leaderboard directly readable without Git LFS.
 results.csv -filter diff merge text eol=lf
+
+# Keep chart source data directly readable and reproducible.
+assets/visuals/baseline-bboard.csv -filter diff merge text eol=lf

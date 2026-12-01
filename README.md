@@ -1,6 +1,16 @@
-# NLPCC2026-Shared-Task-4: LLM-based Investment Advisor Agents for Asset Allocation in the Chinese Market
+# CN-Buzz2Portfolio · NLPCC 2026 Shared Task 4
+
+![CN-Buzz2Portfolio: financial news to portfolio decisions](assets/visuals/hero.png)
 
 [中文](README-CN.md)
+
+[Paper](https://arxiv.org/abs/2603.22305) · [Project page](https://splash-li.github.io/NLPCC2026-Shared-Task-4/) · [Final results](RESULTS.md) · [Data & starter kit](NLPCC_tasks/README.md)
+
+## From news to portfolio decisions
+
+![CN-Buzz2Portfolio benchmark pipeline from the overview paper](assets/visuals/benchmark-teaser.png)
+
+Daily financial news and historical market data → participant-designed investment agents → macro allocation / sector rotation → standardized backtesting. Task overview reproduced from the final paper.
 
 > ⚠️ **IMPORTANT DISCLAIMER**
 > 
@@ -13,13 +23,24 @@ NLPCC 2026 Shared Task 4 has concluded, and the work was presented at the confer
 - **Track 2 winner: FinArbi**, B-board Sharpe ratio **1.97**.
 - [Full final rankings and scores](RESULTS.md) · [Machine-readable results](results.csv) · [Teams and affiliations](PARTICIPANTS.md)
 
+![Complete B-board Sharpe ratios for both competition tracks](assets/visuals/final-results.png)
+
 Final rankings use unrounded Sharpe ratios on the hidden 2026 B-board (January 1–June 1). Scores refer to the frozen competition evaluation.
 
 ## Papers and Resources
 
-- Competition overview: *Benchmarking LLM-Based Investment Advisor Agents for Asset Allocation in the Chinese ETF Market: Overview of NLPCC 2026 Shared Task 4*. [Final PDF](papers/NLPCC2026-Shared-Task-4-Overview.pdf).
-- [Earlier benchmark preprint: CN-Buzz2Portfolio](https://arxiv.org/abs/2603.22305v1) (archived v1; an update of the same arXiv entry is being prepared).
+- Competition overview: *Benchmarking LLM-Based Investment Advisor Agents for Asset Allocation in the Chinese ETF Market: Overview of NLPCC 2026 Shared Task 4*. [Official paper](https://arxiv.org/abs/2603.22305) · [PDF mirror](papers/NLPCC2026-Shared-Task-4-Overview.pdf).
 - [Task website](https://splash-li.github.io/NLPCC2026-Shared-Task-4/) · [Official conference page](http://tcci.ccf.org.cn/conference/2026/shared-tasks/)
+
+## Paper experiments: the CPA baseline
+
+![Organizer CPA baselines compared with quantitative and market references](assets/visuals/baseline-comparison.png)
+
+With the same Compression–Perception–Allocation workflow, different LLMs exhibit different investment profiles. The figure includes all 10 LLMs and 4 quantitative / market references from the paper's 2026 B-board experiments. **These organizer baseline experiments are separate from the participant rankings above.** See the paper for returns, drawdown, and results across all three periods.
+
+## At NLPCC 2026
+
+<table><tr><td width="55%"><a href="http://tcci.ccf.org.cn/conference/2026/shared-tasks/#task-4"><img src="assets/visuals/nlpcc-official-task.png" alt="Official NLPCC 2026 Task 4 page" width="100%"></a></td><td width="45%"><a href="papers/NLPCC2026-Organizer-Certificate.pdf"><img src="assets/visuals/organizer-certificate.png" alt="NLPCC 2026 certificate of appreciation to the organizing team" width="100%"></a></td></tr><tr><td>Official conference task page</td><td>Certificate of appreciation to all organizers</td></tr></table>
 
 ## Task Overview
 This task evaluates the ability of LLM-based Investment Advisor Agents to perform complex reasoning and quantitative decision-making in the Chinese capital market. Moving beyond traditional text analysis, the competition challenges participants to develop agents that interpret daily macroeconomic signals and sectoral shifts to execute daily asset allocation strategies.
