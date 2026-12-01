@@ -1,5 +1,7 @@
 # CN-Buzz2Portfolio · NLPCC 2026 Shared Task 4
 
+> **论文已被 NLPCC 2026 接收 · Shared Task 4 综述** — [大会官方日程](http://tcci.ccf.org.cn/conference/2026/program/workshops/#evaluation-i) · Evaluation Workshop I，Session 3。
+
 ![CN-Buzz2Portfolio: financial news to portfolio decisions](assets/visuals/hero.png)
 
 [English](README.md)
