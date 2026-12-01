@@ -17,6 +17,12 @@ Daily financial news and historical market data → participant-designed investm
 > ⚠️ **IMPORTANT DISCLAIMER**
 > 
 > **All data, competition materials, and code related to this task are intended for academic research purposes only and do not constitute any form of investment advice.**
+## Organizing team recognition
+
+Certificate of Appreciation issued by NLPCC 2026 to the full organizing team.
+
+<a href="papers/NLPCC2026-Organizer-Certificate.pdf"><img src="assets/visuals/organizer-certificate.png" alt="NLPCC 2026 organizing team certificate" width="850"></a>
+
 ## Competition Completed — Final Results
 
 NLPCC 2026 Shared Task 4 has concluded, and the work was presented at the conference. Of 26 registered teams, 14 submitted valid systems: 10 entered macro-asset allocation and 13 entered sector rotation. Teams could enter both tracks.
@@ -42,7 +48,9 @@ With the same Compression–Perception–Allocation workflow, different LLMs exh
 
 ## At NLPCC 2026
 
-<table><tr><td width="55%"><a href="http://tcci.ccf.org.cn/conference/2026/shared-tasks/#task-4"><img src="assets/visuals/nlpcc-official-task.png" alt="Official NLPCC 2026 Task 4 page" width="100%"></a></td><td width="45%"><a href="papers/NLPCC2026-Organizer-Certificate.pdf"><img src="assets/visuals/organizer-certificate.png" alt="NLPCC 2026 certificate of appreciation to the organizing team" width="100%"></a></td></tr><tr><td>Official conference task page</td><td>Certificate of appreciation to all organizers</td></tr></table>
+<a href="http://tcci.ccf.org.cn/conference/2026/shared-tasks/#task-4"><img alt="Official NLPCC 2026 Task 4 page" src="assets/visuals/nlpcc-official-task.png" width="100%"/></a>
+
+Official conference task page.
 
 ## Task Overview
 This task evaluates the ability of LLM-based Investment Advisor Agents to perform complex reasoning and quantitative decision-making in the Chinese capital market. Moving beyond traditional text analysis, the competition challenges participants to develop agents that interpret daily macroeconomic signals and sectoral shifts to execute daily asset allocation strategies.

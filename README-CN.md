@@ -18,6 +18,12 @@
 >
 > **本任务相关的数据、比赛材料与代码仅用于学术研究，不构成任何形式的投资建议。**
 
+## 组织者致谢证书
+
+NLPCC 2026 向全体组织者颁发的致谢证书。
+
+<a href="papers/NLPCC2026-Organizer-Certificate.pdf"><img src="assets/visuals/organizer-certificate.png" alt="NLPCC 2026 organizing team certificate" width="850"></a>
+
 ## 比赛结束与最终结果
 
 NLPCC 2026 Shared Task 4 已结束，相关工作已在大会进行汇报。共 26 支队伍报名，14 支队伍提交有效系统，其中宏观配置赛道 10 支、行业轮动赛道 13 支，队伍可同时参加两个赛道。
@@ -43,7 +49,9 @@ NLPCC 2026 Shared Task 4 已结束，相关工作已在大会进行汇报。共 
 
 ## 大会与组织工作
 
-<table><tr><td width="55%"><a href="http://tcci.ccf.org.cn/conference/2026/shared-tasks/#task-4"><img src="assets/visuals/nlpcc-official-task.png" alt="NLPCC 2026 官方 Task 4 页面" width="100%"></a></td><td width="45%"><a href="papers/NLPCC2026-Organizer-Certificate.pdf"><img src="assets/visuals/organizer-certificate.png" alt="NLPCC 2026 组委会致谢证书" width="100%"></a></td></tr><tr><td>大会官方任务介绍</td><td>颁发给全体组织者的致谢证书</td></tr></table>
+<a href="http://tcci.ccf.org.cn/conference/2026/shared-tasks/#task-4"><img alt="NLPCC 2026 官方 Task 4 页面" src="assets/visuals/nlpcc-official-task.png" width="100%"/></a>
+
+大会官方任务介绍。
 
 ## 任务介绍
 
