@@ -79,7 +79,18 @@ NLPCC 2026 Shared Task 4 已结束，相关工作已在大会进行汇报。共 
 
 ## 主办方
 
-易方达基金管理有限公司、清华大学、北京大学、武汉大学、香港科技大学（广州）、香港理工大学
+<table>
+<tr>
+<td align="center" width="33%"><img src="images/E_Fund_Management_Logo.png" alt="E Fund Management Co., Ltd." height="60"><br><sub>易方达基金管理有限公司</sub></td>
+<td align="center" width="33%"><img src="images/tsinghua-university-logo.png" alt="Tsinghua University" height="60"><br><sub>清华大学</sub></td>
+<td align="center" width="33%"><img src="images/peking-university-logo.png" alt="Peking University" height="60"><br><sub>北京大学</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="images/WUHAN-UNIVERSITY-Logo.png" alt="Wuhan University" height="60"><br><sub>武汉大学</sub></td>
+<td align="center" width="33%"><img src="images/hong-kong-university-of-science-and-technology-logo.png" alt="The Hong Kong University of Science and Technology (Guangzhou)" height="60"><br><sub>香港科技大学（广州）</sub></td>
+<td align="center" width="33%"><img src="images/hong-kong-polytechnic-university-logo.png" alt="The Hong Kong Polytechnic University" height="60"><br><sub>香港理工大学</sub></td>
+</tr>
+</table>
 
 联系方式：
 

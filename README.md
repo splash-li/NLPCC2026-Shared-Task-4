@@ -74,8 +74,20 @@ The final scores refer to the frozen competition data and protocol. News text in
 * NLPCC & CCF-NLP Certification: The top 1 participating team of each track were eligible for certification by NLPCC and CCF-NLP.
 * Workshop Registration Support: One member from each of the top 3 teams of each track who attends the conference in person was eligible for support for the workshop registration fee.
 
-## Organizer: 
-E Fund Management Co., Ltd., Tsinghua University, Peking University, Wuhan University, The Hong Kong University of Science and Technology (Guangzhou), The Hong Kong Polytechnic University
+## Organizers
+
+<table>
+<tr>
+<td align="center" width="33%"><img src="images/E_Fund_Management_Logo.png" alt="E Fund Management Co., Ltd." height="60"><br><sub>E Fund Management Co., Ltd.</sub></td>
+<td align="center" width="33%"><img src="images/tsinghua-university-logo.png" alt="Tsinghua University" height="60"><br><sub>Tsinghua University</sub></td>
+<td align="center" width="33%"><img src="images/peking-university-logo.png" alt="Peking University" height="60"><br><sub>Peking University</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="images/WUHAN-UNIVERSITY-Logo.png" alt="Wuhan University" height="60"><br><sub>Wuhan University</sub></td>
+<td align="center" width="33%"><img src="images/hong-kong-university-of-science-and-technology-logo.png" alt="The Hong Kong University of Science and Technology (Guangzhou)" height="60"><br><sub>The Hong Kong University of Science and Technology (Guangzhou)</sub></td>
+<td align="center" width="33%"><img src="images/hong-kong-polytechnic-university-logo.png" alt="The Hong Kong Polytechnic University" height="60"><br><sub>The Hong Kong Polytechnic University</sub></td>
+</tr>
+</table>
 
 Contact: 
 * Shilong Li (lishilong@efunds.com.cn), Jiangpeng Yan (yanjiangpeng@efunds.com.cn)
